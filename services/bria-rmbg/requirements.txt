@@ -1,6 +1,6 @@
 fastapi==0.115.12
 uvicorn[standard]==0.34.2
-python-multipart==0.0.20
+python-multipart==0.0.31
 pillow==11.3.0
 numpy==2.0.2
 torch==2.8.0
